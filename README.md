@@ -1,6 +1,7 @@
 ---
 
-## title: Spring BootのControllerをJARライブラリ化し、インポートするだけでMarkdownをブラウザ表示する tags: Java SpringBoot Gradle Markdown AutoConfiguration private: false
+## Spring BootのControllerをJARライブラリ化し、インポートするだけでMarkdownをブラウザ表示する 
+ #Java #SpringBoot #Gradle #Markdown #AutoConfiguration
 
 # はじめに
 
