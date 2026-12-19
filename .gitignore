@@ -1,0 +1,67 @@
+# Build / Artifacts
+target/
+build/
+bin/
+out/
+!**/src/main/**/build/
+!**/src/test/**/build/
+!**/src/main/**/target/
+!**/src/test/**/target/
+*.jar
+*.war
+*.ear
+*.class
+*.log
+hs_err_pid*
+
+# Maven
+.mvn/
+!mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/
+!**/src/test/**/
+mvnw
+mvnw.cmd
+dependency-reduced-pom.xml
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Gradle
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+.gradletasknamecache
+
+# IDE (Eclipse / STS / IntelliJ / VS Code)
+.metadata
+.project
+.classpath
+.factorypath
+.settings/
+.springBeans
+.sts4-cache/
+.apt_generated
+.recommenders
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+
+# Secrets & Local config
+.env
+*.env
+secrets.yml
+config/secret/
+src/main/resources/application-local.properties
+src/main/resources/application-local.yml
+
+# OS / Temp
+.DS_Store
+Thumbs.db
+*.sw?
+*~
+*.bak
+*.tmp
