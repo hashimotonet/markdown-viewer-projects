@@ -1,0 +1,63 @@
+# ==========================================
+# Java コンパイル生成物・ログ
+# ==========================================
+*.class
+*.log
+*.ctxt
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+replay_pid*
+
+# ==========================================
+# Gradle 関連
+# ==========================================
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# ==========================================
+# Eclipse 固有の設定ファイル
+# ==========================================
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders
+.project
+.classpath
+
+# 外部ツールビルダー
+.externalToolBuilders/
+
+# ローカルでインポートされた「新規プロジェクトとして」のファイル
+*.launch
+
+# ==========================================
+# OS 固有のキャッシュ・システムファイル
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# 機密情報・環境設定（必要に応じて調整）
+# ==========================================
+.env
+*.pem
+*.key
+# application-local.properties
+# application-local.yml

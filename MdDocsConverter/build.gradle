@@ -1,0 +1,65 @@
+plugins {
+    id 'java'
+    id 'eclipse'
+    id 'java-library'
+    id 'maven-publish'
+    id 'org.springframework.boot' version '3.5.16'
+    id 'io.spring.dependency-management' version '1.1.7'
+}
+
+group = 'yokohama.osm'
+version = '1.0.0-SNAPSHOT'
+
+bootJar {
+	enabled = false
+}
+
+jar {
+	enabled = true
+	archiveClassifier = ''
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+repositories {
+    mavenCentral()
+    mavenLocal()
+}
+
+ext['jackson-bom.version'] = '2.22.4'
+
+dependencies {
+
+    // Spring Boot標準のLogbackを除外
+    configurations.configureEach {
+        exclude group: 'org.springframework.boot', module: 'spring-boot-starter-logging'
+    }
+
+    // Log4j2
+    implementation 'org.springframework.boot:spring-boot-starter-log4j2'
+
+    // Spring Boot
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+
+    // Lombok
+    compileOnly 'org.projectlombok:lombok'
+    annotationProcessor 'org.projectlombok:lombok'
+
+    // CommonMark
+    api 'org.commonmark:commonmark:0.24.0'
+    api 'org.commonmark:commonmark-ext-gfm-tables:0.24.0'
+    
+}
+
+publishing {
+    publications {
+        mavenJava(MavenPublication) {
+            from components.java
+        }
+    }
+}
+
