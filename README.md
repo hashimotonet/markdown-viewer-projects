@@ -212,7 +212,7 @@ http://localhost:8080/documentation/example.md
 | **4. パストラバーサル対策** | `normalize()` した上で、`documentDirectory` 配下に収まっているかをチェックし、範囲外であれば `403` または `404` を返すようにします。 |
 | **5. 文字コード（UTF-8）の明示** | `MediaType.TEXT_HTML` だけだと環境によって文字化けする場合があるため、`text/html; charset=UTF-8` のように UTF-8 を明示します。 |
 
-## 改善後の `DocsController` サンプル
+## `DocsController` サンプル
 
 ```java
 package yokohama.osm.controller.docs;
